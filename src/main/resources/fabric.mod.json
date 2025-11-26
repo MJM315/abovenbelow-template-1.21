@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "abovenbelow",
+	"version": "${version}",
+	"name": "abovenbelow",
+	"description": "yasss!!! above and below mod adds cool stuff!!!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/abovenbelow/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.acaiiberry.anb.Abovenbelow"
+		],
+		"fabric-datagen": [
+			"net.acaiiberry.anb.AbovenbelowDataGenerator"
+		],
+        "client": [
+        "net.acaiiberry.anb.AnbClient"
+      ]
+	},
+	"mixins": [
+		"abovenbelow.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
